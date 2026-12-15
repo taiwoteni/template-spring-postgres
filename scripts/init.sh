@@ -23,9 +23,9 @@ assume_yes=0
 origin="$(git remote get-url origin 2>/dev/null || true)"
 default_repo="$(basename "$PWD")"
 default_owner=""
-if [[ "$origin" =~ github\.com[:/]([^/]+)/([^/.]+)(\.git)?$ ]]; then
+if [[ "$origin" =~ github\.com[:/]([^/]+)/([^/]+)$ ]]; then
   default_owner="${BASH_REMATCH[1]}"
-  default_repo="${BASH_REMATCH[2]}"
+  default_repo="${BASH_REMATCH[2]%.git}" # repo names may contain dots, so strip only a final .git
 fi
 default_holder="$(git config user.name 2>/dev/null || true)"
 
