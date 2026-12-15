@@ -65,6 +65,11 @@ Checked against each project's latest release on 15 Dec 2026.
 
 Dependabot proposes Maven, Actions and image updates weekly. It leaves major upgrades of Java and Postgres to be done by hand.
 
+## Built from it
+
+- [ledger-escrow](https://github.com/taiwoteni/ledger-escrow): a double-entry ledger and escrow state machine, with idempotent writes and nightly reconciliation.
+- [policy-engine](https://github.com/taiwoteni/policy-engine): multi-tenant authorization with policies as data and a tamper-evident audit log.
+
 ## Licence
 
 [MIT](LICENSE)

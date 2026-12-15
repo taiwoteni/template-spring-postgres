@@ -8,6 +8,10 @@ All notable changes to this template are recorded here. The format follows [Keep
 
 - `init.sh` reads the owner and repository from a GitHub remote whose name contains a dot, instead of stopping with "OWNER is empty".
 
+### Changed
+
+- The README lists the projects built from this template.
+
 ## [0.1.0] - 2026-12-15
 
 ### Added
